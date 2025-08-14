@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>电子设备配置参考网站</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>电子设备配置参考网站</h1>
+        <p>为您提供详细的电子设备配置信息，方便您选择合适的设备</p>
+    </header>
+    
+    
+    <div class="main-tabs">
+        <div class="tab-container">
+            <button class="tab" onclick="switchTab('phone-guide')">了解手机配置</button>
+        </div>
+        
+        <div class="tab-container">
+            <button class="tab" onclick="switchTab('laptop-guide')">了解电脑配置</button>
+        </div>
+    </div>
+    
+    <!-- 了解手机配置区域 -->
+    <div id="phone-guide-section" class="series-container" style="display: block;">
+        <div class="series-header">
+            <h2 class="series-title">了解手机配置</h2>
+        </div>
+        <p>在这里您可以了解手机各个硬件组件的作用和重要性：</p>
+        
+        <h3>主要硬件组件介绍</h3>
+        <div class="components-container">
+            <div class="component-card cpu-section">
+                <div class="cpu-left">
+                    <div class="image-container">
+                        <img src="处理器.png" alt="手机处理器示意图" class="component-image">
+                    </div>
+                    <div class="text-container">
+                        <h4>处理器(CPU)</h4>
+                        <p>手机的"大脑"，负责处理各种计算任务，影响运行速度和性能。它是手机性能的核心，集成了 CPU、GPU、AI处理单元、ISP（图像信号处理器）以及其他硬件模块。它的性能决定了手机的运算速度、图形渲染能力、图像处理及对人工智能任务的处理效率。</p>
+                        <p>右侧为cpu天梯图</p>    
+                    </div>
+                </div>
+                <div class="cpu-right">
+                    <img src="手机cpu天梯图.jpg" alt="手机CPU天梯图" class="cpu-ladder-image">
+                </div>
+            </div>
+            
+            <div class="component-card">
+                <div class="image-container">
+                    <img src="内存.jpg" alt="手机内存示意图" class="component-image">
+                </div>
+                <div class="text-container">
+                    <h4>内存(RAM)——多任务处理的保障</h4>
+                    <p>它主要是计算和软件运行数据用的，运行内存越大后台可以运行的软件就越多，但也要看处理器的内存类型和速度。
+这个和系统也有一定关系。
+安卓系统的处理机制是应用在后台时是不会关闭的，只有内存不足才会清除一部分应用。而苹果系统的处理机制是应用在后台时，它在内存中处于冷冻状态，保留镜像（即退出之前的画面），占击该程序，则重新激活；
+安卓系统开源，每个厂家都可以定制系统，导致越来越大，运行的时候系统都占不少；
+还有就是安卓应用不通过应用市场也可以安装，有些 App 不注重内存优化。
+所以如果是要使用2-3年或者更久的建议12GB起步。
+
+</p>
+                </div>
+            </div>
+            
+            <div class="component-card">
+                <div class="image-container">
+                    <img src="存储空间.jpg" alt="手机存储空间示意图" class="component-image">
+                </div>
+                <div class="text-container">
+                    <h4>存储空间(ROM)——存放数据的核心</h4>
+                    <p>永久存储数据、应用程序和系统文件的空间。</p>
+                    <p>推荐256G以上，游戏、摄影爱好者可考虑512G及以上</p>
+                </div>
+            </div>
+            
+            <div class="component-card">
+                <div class="image-container">
+                    <img src="屏幕.png" alt="手机屏幕示意图" class="component-image">
+                </div>
+                <div class="text-container">
+                    <h4>屏幕</h4>
+                    <p>显示内容的组件，尺寸、分辨率和材质影响视觉体验。</p>
+                    <p>·分辨率 ：在相同的屏幕尺寸下，分辨率越高，显示越清晰。目前以 1080P 的较多，当然还有 720P、1.5K、2K、4K 的其他分辨率手机。</p>
+                    <p>·刷新率 ：指 1s 内画面刷新的次数。刷新率越高，所显示的画面稳定性就越好。比较常见的就是 60Hz、90Hz、120Hz、144Hz，一般为了更高的游戏体验，会选择高刷新率的手机</p>
+                </div>
+            </div>
+            
+            <div class="component-card">
+                <div class="image-container">
+                    <img src="摄像头.jpg" alt="手机摄像头示意图" class="component-image">
+                </div>
+                <div class="text-container">
+                    <h4>摄像头</h4>
+                    <p>·像素:同类型的摄像头一般都是像素越高越好，像素越高，生成的图片也就越大(ps:所以手机内存也必须要大了)。</p>
+                    <p>·镜头：有广角、超广角、长焦、微距、景深、人像、潜望、黑白等</p>
+                    <p>·光学防抖：是一种减少或消除相机抖动影响的技术。通过在镜头或传感器上安装一个小型的机械组件，光学防抖能够在拍摄时自动调整镜头或传感器的角度，抵消手持设备的震动，从而提高图像的清晰度，尤其在拍摄低光环境或长曝光照片时效果更为显著</p>
+                </div>
+            </div>
+            
+            <div class="component-card">
+                <div class="image-container">
+                    <img src="电池.jpg" alt="手机电池示意图" class="component-image">
+                </div>
+                <div class="text-container">
+                    <h4>电池</h4>
+                    <p>提供电力支持，容量越大通常续航越久。</p>
+                </div>
+            </div>
+            
+            <div class="component-card">
+                <div class="image-container">
+                    <img src="充电速率.jpg" alt="充电速率示意图" class="component-image">
+                </div>
+                <div class="text-container">
+                    <h4>充电速率</h4>
+                    <p>通常为有线充电速率，部分机型支持无线充电</p>
+                    <p>一般速度越大充电时间越短，但可能发热问题严重。</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 如何选择适合自己的手机 -->
+        <div id="phone-selection-guide" class="selection-guide">
+            <h3>如何选择适合自己的手机</h3>
+            <p>选择手机时应根据个人需求考虑：</p>
+            <ul>
+                <li>预算范围</li>
+                <li>主要用途（游戏、拍照、办公等）</li>
+                <li>品牌偏好</li>
+                <li>屏幕尺寸要求</li>
+                <li>电池续航需求</li>
+                <li>拍照质量要求</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 了解电脑配置区域 -->
+    <div id="laptop-guide-section" class="series-container" style="display: none;">
+        <div class="series-header">
+            <h2 class="series-title">了解电脑配置</h2>
+        </div>
+        <p>在这里您可以了解笔记本电脑各个硬件组件的作用和重要性：</p>
+        
+        <h3>主要硬件组件介绍</h3>
+        <div class="components-container">
+            
+            <div class="component-card">
+                <h4>处理器(CPU)</h4>
+                <p>电脑的"大脑"，负责执行各种计算任务，影响整体性能。常见的有Intel的Core系列和AMD的Ryzen系列。</p>
+            </div>
+            
+            <div class="component-card">
+                <h4>内存(RAM)</h4>
+                <p>临时存储正在运行的程序和数据，越大能同时处理的任务越多。一般建议至少8GB，游戏或专业应用建议16GB或更高。</p>
+            </div>
+            
+            <div class="component-card">
+                <h4>硬盘存储</h4>
+                <p>永久存储数据、程序和操作系统。分为机械硬盘(HDD)和固态硬盘(SSD)，SSD速度更快但价格较高。</p>
+            </div>
+            
+            <div class="component-card">
+                <h4>显卡(GPU)</h4>
+                <p>处理图形显示任务，对游戏、视频编辑、3D建模等图形密集型应用很重要。分为集成显卡和独立显卡。</p>
+                <p>集成显卡（集显）通常是与CPU集成在一起的，不具备独立的显存，而是使用计算机的主内存。这种设计使得集显在制造和能源消耗上更为经济和高效，但相应的，其图形处理能力通常不如独立显卡。集显适合执行办公软件、网页浏览和看视频等基本操作，对于不经常进行高负荷图形处理的用户来说，集显是一个成本效益高的选择。</p>
+                <p>独立显卡（独显）拥有自己的显存和显卡处理器，不依赖CPU的计算能力，因此能提供更高的图形处理性能。独显更适合处理图形密集型的任务，如高级游戏、3D建模和视频编辑。它能够处理更复杂的图形任务，支持更高的显示分辨率和更复杂的图形效果，为用户带来更为流畅和细腻的视觉体验。</p>
+                <p>·显卡建议</p>
+                <p>如果是工作上作用：
+
+                    学习、表格之类的：轻薄本核显即可
+
+                    部分需要3D性能：全能本MX450
+
+                    如果是游戏端使用：
+
+                    如果是中低端游戏要求，那么选1650显卡就可以；
+
+                    如果是中端游戏要求，那么选1650ti、1660TI显卡就可以；
+
+                    如果是中高游戏端游戏要求，那么选2060/2070显卡就可以；
+
+                    如果是更高级别游戏要求，那么选2070-MaxQ/2080-MaxQ显卡就可以</p>
+            </div>
+            
+            <div class="component-card">
+                <h4>屏幕</h4>
+                <p>显示内容的组件，尺寸、分辨率、色域和刷新率影响视觉体验。常见的有13.3、14、15.6、17英寸等尺寸。</p>
+            </div>
+            
+            <div class="component-card">
+                <h4>电池</h4>
+                <p>提供移动办公的电力支持，容量影响续航时间。一般在40Wh到100Wh之间，高端商务本通常续航更久。</p>
+            </div>
+            
+            <div class="component-card">
+                <h4>接口</h4>
+                <p>连接外部设备的端口，如USB、HDMI、Type-C等。丰富的接口能提供更好的扩展性。</p>
+            </div>
+        </div>
+        
+        <h3>常见笔记本电脑类型</h3>
+        <div class="components-container">
+            <div class="component-card">
+                <h4>轻薄本</h4>
+                <p>重量轻，便于携带，适合办公和日常使用，性能适中，续航较长。</p>
+            </div>
+            
+            <div class="component-card">
+                <h4>游戏本</h4>
+                <p>性能强劲，专为游戏设计，通常配备高刷新率屏幕和独立显卡，但较厚重。</p>
+            </div>
+            
+            <div class="component-card">
+                <h4>商务本</h4>
+                <p>注重安全性和稳定性，外观简洁，续航长，适合商务人士。</p>
+            </div>
+            
+            <div class="component-card">
+                <h4>工作站</h4>
+                <p>专为专业设计、视频剪辑等高性能需求设计，配置高端，价格昂贵。</p>
+            </div>
+        </div>
+        
+        <h3>如何选择适合自己的笔记本电脑</h3>
+        <p>选择笔记本电脑时应根据使用场景考虑：</p>
+        <ul>
+            <li>预算范围：确定购买预算，不同价位对应不同配置水平</li>
+            <li>主要用途：办公文档处理、编程开发、游戏娱乐、图形设计等</li>
+            <li>便携性要求：经常携带外出建议选择轻薄本</li>
+            <li>性能需求：根据软件要求选择合适的CPU、内存和显卡</li>
+            <li>屏幕要求：考虑尺寸、分辨率和色彩准确性</li>
+            <li>电池续航：移动办公需求高的用户应关注续航能力</li>
+            <li>售后服务：选择有良好售后服务的品牌</li>
+        </ul>
+    </div>
+    
+    <footer>
+        <p>以上配置信息仅供参考，具体以官方发布为准</p>
+        <p>本网站旨在为用户提供电子设备配置对比参考</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
